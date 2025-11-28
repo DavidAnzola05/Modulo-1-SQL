@@ -1,0 +1,1 @@
+LOAD DATA LOCAL INFILE 'Datos.txt' INTO TABLE sales_repDaac;

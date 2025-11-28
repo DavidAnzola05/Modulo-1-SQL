@@ -1,0 +1,1 @@
+insert into sales_repDaac values(1,'Smith','John',10);
